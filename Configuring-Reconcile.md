@@ -39,7 +39,7 @@ Do not grab the configuration from here - manually copy `config.example.json` to
         "*@moderate.us"
       ],
 
-      "debug_chan": "#channel" // a debug channel where exceptions will be gisted to.
+      "debug_chan": "#channel" // (optional) a debug channel where exceptions will be gisted to.
     }
   },
 
