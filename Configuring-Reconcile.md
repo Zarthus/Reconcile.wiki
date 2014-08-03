@@ -57,11 +57,10 @@ Do not grab the configuration from here - manually copy `config.example.json` to
         // any data can be in here, in whichever format you wish to handle it. As long as it is logical.
     },
     
-    // Example - a flood control module.
-    "FloodControl": {
-      "channels": ["#test", "#test2"],
-      "ban_on_flood": true
-    }
+    // The entertainment module:
+    "Entertainment": {
+      "rate_limit_delay": 10 // time in seconds on how often you can use a command from this module.
+    }    
   },
   
   // bot metadata, generally data that is used in certain modules.
