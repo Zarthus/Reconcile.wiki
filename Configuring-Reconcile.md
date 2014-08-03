@@ -27,6 +27,9 @@ Do not grab the configuration from here - manually copy `config.example.json` to
           "#channel1", "#channel2"
       ],
 
+      // (optional) a debug channel where exceptions will be gisted to.
+      "debug_chan": "#channel", 
+      
       // A list of administrators, supports wildcard *, nickname (anything before !) can be left out.
       // administrators have access to everything, use this with caution.
       "administrators": [
@@ -37,9 +40,7 @@ Do not grab the configuration from here - manually copy `config.example.json` to
         "hej@hello.me",
         "bye@goodbye.net",
         "*@moderate.us"
-      ],
-
-      "debug_chan": "#channel" // (optional) a debug channel where exceptions will be gisted to.
+      ]
     }
   },
 
