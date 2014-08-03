@@ -60,7 +60,11 @@ Do not grab the configuration from here - manually copy `config.example.json` to
     // The entertainment module:
     "Entertainment": {
       "rate_limit_delay": 10 // time in seconds on how often you can use a command from this module.
-    }    
+    },
+
+    "XkcdHyphen": {
+      "full_sentence": false // return partial (false) 'sweet ass-car' or full (true) 'that's a sweet ass-car'
+    }
   },
   
   // bot metadata, generally data that is used in certain modules.
