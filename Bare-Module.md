@@ -1,6 +1,7 @@
 Bare module
 And here is a bare module containing only the bare essentials:
 
+```
 """
 MyModule by Zarthus
 Licensed under <license>
@@ -31,3 +32,4 @@ class MyModule(moduletemplate.BotModule):
 
     def on_numeric(self, numeric, data):
         pass
+```
