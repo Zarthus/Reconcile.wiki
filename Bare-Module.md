@@ -1,6 +1,3 @@
-Bare module
-===========
-
 And here is a bare module containing only the bare essentials:
 
 ```
