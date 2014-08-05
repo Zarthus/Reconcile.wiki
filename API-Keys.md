@@ -60,7 +60,7 @@ API Limitations: Unknown.
 
 This is the API Key for the `goo.gl` url shortening service  
 
-Name in config.json: `google`  
+Name in config.json: `googl`  
 This API key is used in the following module(s): None  
 Website: https://goo.gl  
 Get your own API key here: https://developers.google.com/url-shortener/v1/getting_started#AboutAuthorization  
