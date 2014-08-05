@@ -1,5 +1,3 @@
-### Example Module
-
 ```
 """
 ExampleModule by Zarthus
