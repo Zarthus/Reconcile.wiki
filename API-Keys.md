@@ -55,6 +55,19 @@ Registration Required: Apply through contact form.
 Free: Yes  
 API Limitations: Unknown.  
 
+
+### Goo.gl
+
+This is the API Key for the `goo.gl` url shortening service  
+
+Name in config.json: `google`  
+This API key is used in the following module(s): None  
+Website: https://goo.gl  
+Get your own API key here: https://developers.google.com/url-shortener/v1/getting_started#AboutAuthorization  
+Registration Required: Yes  
+Free: Yes  
+API Limitations (if any): Unknown  
+
 ### Wolfram Alpha
 
 This is the API Key for the `Wolfram|Alpha` service.  
