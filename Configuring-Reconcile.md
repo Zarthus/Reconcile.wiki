@@ -20,6 +20,7 @@ Do not grab the configuration from here - manually copy `config.example.json` to
 
       "command_prefix": "!", // The prefix all commands will have.
       "invite_join": true, // join channels when invited by anyone
+      "modes": "+w", // (optional) which modes should be set upon the bot on connection? needs + and - symbols.
       
       // This is an OPTIONAL setting. Not specifying means you will make use of storing and deleting channels dynamically.
       // If you only want your bot to be in a specific set of channels and nowhere else. As such, it is not shown in the default config.
