@@ -23,8 +23,8 @@ getChannelData(channel)  # Retrieve array of users on channel.
 getUserData(nick)  # Retrieve array of data about user. 
 
 isBotAdmin(nick), isBotMod(nick),
-isOper(nick), isIdentified(nick)
-isOp(nick, channel), isVoice(nick, channel), isOn(nick, channel),
+isOper(nick), isIdentified(nick),
+isOp(nick, channel), isVoice(nick, channel), isOn(nick, channel)
 ```
 
 To get a metadata entry from the config, use `getMetadata("metadata")`, and by default any configuration that matches your class name from the config is loaded in `self.module_data`.  
