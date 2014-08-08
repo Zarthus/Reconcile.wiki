@@ -1,6 +1,10 @@
 This wiki page contains all configuration options for Reconcile with small comments describing what they do.
 Do not grab the configuration from here - manually copy `config.example.json` to `config.json`
 
+Some configuration options are required where others are optional. `config.py` will try its best to fill in every field if left out, even if required. Some will trigger a warning, but none of them will be a fatal error. You should however try to resolve warnings.
+
+If you have an erroneous configuration, try putting your configuration file through a JSON validator like http://jsonlint.com/.
+
 ```
 {
   "irc": { // irc block
@@ -43,7 +47,7 @@ Do not grab the configuration from here - manually copy `config.example.json` to
         "*@moderate.us"
       ],
 
-      // A list of channels the 'join' command is unable to join.
+      // (optional) A list of channels the 'join' command is unable to join.
       "disallowed_channels": [
         "#channel1", "#fakereconcile"
       ]
