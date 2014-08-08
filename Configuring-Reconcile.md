@@ -41,6 +41,11 @@ Do not grab the configuration from here - manually copy `config.example.json` to
         "hej@hello.me",
         "bye@goodbye.net",
         "*@moderate.us"
+      ],
+
+      // A list of channels the 'join' command is unable to join.
+      "disallowed_channels": [
+        "#channel1", "#fakereconcile"
       ]
     }
   },
@@ -58,13 +63,6 @@ Do not grab the configuration from here - manually copy `config.example.json` to
         // any data can be in here, in whichever format you wish to handle it. As long as it is logical.
     },
     
-    "BasicCommands": {
-      // A list of channels the 'join' command is unable to join.
-      // channel names should be in *lowercase*
-      "disallowed_channels": [
-        "#channel1", "#fakereconcile"
-      ]
-    },
     // The entertainment module:
     "Entertainment": {
       "rate_limit_delay": 10 // time in seconds on how often you can use a command from this module.
