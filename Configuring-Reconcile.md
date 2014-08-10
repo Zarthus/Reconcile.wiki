@@ -25,6 +25,13 @@ If you have an erroneous configuration, try putting your configuration file thro
       "command_prefix": "!", // The prefix all commands will have.
       "invite_join": true, // join channels when invited by anyone
       "modes": "+w", // (optional) which modes should be set upon the bot on connection? needs + and - symbols.
+
+      // Optional: List of things to do when just connecting. Such as opering up, sending a PASS or other things.
+      // These commands should all be RAW commands.
+      "perform": [ 
+        "PRIVMSG Zarth-us :Hey! I am connected!",
+        "PASS Reconcile/EsperNet:password"
+      ],
       
       // This is an OPTIONAL setting. Not specifying means you will make use of storing and deleting channels dynamically.
       // If you only want your bot to be in a specific set of channels and nowhere else. As such, it is not shown in the default config.
