@@ -26,6 +26,18 @@ class MyModule(moduletemplate.BotModule):
     def on_action(self, channel, nick, action):
         pass
 
+    def on_join(self, nick, channel):
+        pass
+
+    def on_part(self, nick, channel, message):
+        pass
+
+    def on_kick(self, nick, channel, knick, reason):
+        pass
+
+    def on_quit(self, nick, message):
+        pass
+
     def on_command(self, channel, nick, command, commandtext, mod, admin):
         return False
 
