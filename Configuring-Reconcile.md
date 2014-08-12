@@ -79,6 +79,12 @@ If you have an erroneous configuration, try putting your configuration file thro
       "rate_limit_delay": 10 // time in seconds on how often you can use a command from this module.
     },
 
+    "Weather": {
+      "use_imperial": false, // Use the imperial or metric system.
+      "forecasts_max": 1,  // How many forecasts should the bot message? Do not set this too high, it will get spammy. 5 is the max.
+      "forecasts_ignore_night": false // Should we ignore night forecasts?
+    },
+
     "XkcdHyphen": {
       "full_sentence": false // return partial (false) 'sweet ass-car' or full (true) 'that's a sweet ass-car'
     }
