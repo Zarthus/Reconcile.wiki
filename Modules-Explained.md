@@ -6,6 +6,8 @@ By default it has it's module name as `self.module_name` and `self.db_dir` acces
 ```
 on_module_load(), on_module_unload(), 
 on_privmsg(channel, nick, message), on_action(channel, nick, action),  
+on_join(self, nick, channel), on_part(self, nick, channel, message),
+on_kick(self, nick, channel, knick, reason), on_quit(self, nick, message)
 on_command(channel, nick, command, commandtext, mod, admin),  
 on_numeric(numeric, data)`  
 ```
