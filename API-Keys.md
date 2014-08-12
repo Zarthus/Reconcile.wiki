@@ -81,3 +81,17 @@ Get your own API key here: http://products.wolframalpha.com/api/
 Registration Required: No  
 Free: Yes  
 API Limitations: Restricted to 2.000 non-commercial API calls per month  
+
+### Weather Underground
+
+This is the API Key for the `Weather Underground` service  
+
+Weather Underground provides an extensive weather API  
+
+Name in config.json: `weather_underground`  
+This API key is used in the following module(s): `weather.py`  
+Website: http://www.wunderground.com/  
+Get your own API key here: http://www.wunderground.com/weather/api/  
+Registration Required: Yes  
+Free: Yes  
+API Limitations (if any): Restricted to 1.000 calls per month, 10 per minute  
