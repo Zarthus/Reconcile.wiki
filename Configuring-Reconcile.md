@@ -79,6 +79,10 @@ If you have an erroneous configuration, try putting your configuration file thro
       "rate_limit_delay": 10 // time in seconds on how often you can use a command from this module.
     },
 
+    "Seen": {
+      "store_message": false // Store (up to 50 characters) of messages from people where applicable.
+    },
+
     "Weather": {
       "use_imperial": false, // Use the imperial or metric system.
       "forecasts_max": 1,  // How many forecasts should the bot message? Do not set this too high, it will get spammy. 5 is the max.
