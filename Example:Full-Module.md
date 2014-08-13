@@ -23,7 +23,7 @@ class Example(moduletemplate.BotModule):
     def on_module_unload(self):
         pass
 
-    def on_privmsg(self, channel, nick, message):
+    def on_privmsg(self, target, nick, message):
         """
         On privmsg gets sent to the module whenever someone says something to a channel.
 
@@ -32,12 +32,12 @@ class Example(moduletemplate.BotModule):
         """
         pass
 
-    def on_action(self, channel, nick, action):
+    def on_action(self, target, nick, action):
         """See on_privmsg"""
         pass
 
 
-    def on_command(self, channel, nick, command, commandtext, mod, admin):
+    def on_command(self, target, nick, command, commandtext, mod, admin):
         """
         On command is triggered when someone prefixes the bot by its name, or
         When the command_prefix is sent as first character in a message.
@@ -46,7 +46,7 @@ class Example(moduletemplate.BotModule):
         In here you could define something like:
 
         if command == "hello":
-            return self.reply_channel(channel, nick, "Hello!")
+            return self.message(target, nick, "Hello!")
 
         The returning of True is important! This means no other modules
         will receive an on_command call, because one has already been processed.
@@ -56,16 +56,16 @@ class Example(moduletemplate.BotModule):
 
         # Example command, sends a message to the channel.
         if command == "example":
-            return self.reply_channel(channel, nick, "This is an example module command")
+            return self.message(target, nick, "This is an example module command")
 
         # Another example command where instead of messaging the channel, we send a notice to the user.
         if command == "nexample":
-            return self.reply_notice(nick, "This is an example module command with a notice")
+            return self.notice(nick, "This is an example module command with a notice")
 
         # Lastly, a command which checks if the user is an administrator, and then sends the 'example' API
         # key back to the admin.
         if (command == "api" or command == "getapi") and admin:
-            return self.reply_notice(nick, "Your API key is: {}".format(self.api_key["example"]))
+            return self.notice(nick, "Your API key is: {}".format(self.api_key["example"]))
 
         return False
         
