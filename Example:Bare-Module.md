@@ -20,10 +20,10 @@ class MyModule(moduletemplate.BotModule):
     def on_module_unload(self):
         pass
 
-    def on_privmsg(self, channel, nick, message):
+    def on_privmsg(self, target, nick, message):
         pass
 
-    def on_action(self, channel, nick, action):
+    def on_action(self, target, nick, action):
         pass
 
     def on_join(self, nick, channel):
@@ -38,7 +38,7 @@ class MyModule(moduletemplate.BotModule):
     def on_quit(self, nick, message):
         pass
 
-    def on_command(self, channel, nick, command, commandtext, mod, admin):
+    def on_command(self, target, nick, command, commandtext, mod, admin):
         return False
 
     def on_numeric(self, numeric, data):
