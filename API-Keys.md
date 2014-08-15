@@ -26,6 +26,20 @@ API Limitations (if any): Restricted to 1.000 calls per month
 
 -----
 
+### After the Deadline.
+
+This is the API Key for the `ATD` service  
+
+After the Deadline (ATD) is a service that lets you check a document for spelling mistakes.  
+
+Name in config.json: `atd_spellcheck`  
+This API key is used in the following module(s): `dictionary.py`  
+Website: http://afterthedeadline.com/  
+Get your own API key here: So this service tells you to generate your own key. They recommend an unique identifier paired with a 32-hexcharacter hash. Initiallly, if you provide no API Key, the script will handle generating one for you. See `dictionary.py` on how this is done.  
+Registration Required: No  
+Free: Yes  
+API Limitations (if any): None (http://www.afterthedeadline.com/api.slp)  
+
 ### Open Exchange Rates
 
 This is the API Key for the `Open Exchange Rates` service  
