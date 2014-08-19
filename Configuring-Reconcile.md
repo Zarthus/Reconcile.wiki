@@ -79,8 +79,17 @@ If you have an erroneous configuration, try putting your configuration file thro
       "rate_limit_delay": 10 // time in seconds on how often you can use a command from this module.
     },
 
+    "Quote": {
+        "quote_ratelimit": 15, // how many seconds should (a channel | person) wait before being able to use `quote` again?
+        "quote_ratelimit_individual": true // should we make the entire channel wait when a quote is used, or have the timeout be specific to one person.
+    },
+
     "Seen": {
       "store_message": false // Store (up to 50 characters) of messages from people where applicable.
+    },
+
+    "Tell": {
+      "max_tells": 3 // how many tells can someone (have | send).
     },
 
     "Weather": {
