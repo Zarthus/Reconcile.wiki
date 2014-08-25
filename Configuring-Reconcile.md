@@ -24,6 +24,7 @@ If you have an erroneous configuration, try putting your configuration file thro
 
       "command_prefix": "!", // The prefix all commands will have.
       "invite_join": true, // join channels when invited by anyone
+      "leave_empty_channels": true, // PART channels once the bot is the only user in it.
       "modes": "+w", // (optional) which modes should be set upon the bot on connection? needs + and - symbols.
 
       // Optional: List of things to do when just connecting. Such as opering up, sending a PASS or other things.
@@ -111,7 +112,10 @@ If you have an erroneous configuration, try putting your configuration file thro
     "verbose": true, // verbosity; some things will not be logged if this is set to false. Can be useful for debugging.
     "db_dir": "db/", // In which folder do we store database files?
     "timestamp": "%H:%M", // strftime format of how a timestamp should look, https://docs.python.org/3/library/time.html#time.strftime
-    "logger_terminal_colours": false // Should we log terminal colours, or keep it all the same default colour? May cause issues depending on OS.
+    "logger_terminal_colours": false, // Should we log terminal colours, or keep it all the same default colour? May cause issues depending on OS.
+    "log_to_file": true, // Log everything by the logger to log_dir
+    "log_timestamp": "%Y-%m-%d %H:%M:%S", // strftime() format of timestamps to display in log_dir/*.log files. Redundant setting if log_to_file is false.
+    "log_dir": "logs" // directory to log content to.
   }
 }
 ```
