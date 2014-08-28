@@ -1,4 +1,4 @@
-Every command (see `help <command>` and `commandinfo <command>`) has a syntax help description with either no parameters, required parameters, optional parameters, or a combination of required and optional parameters.
+Every command (for example `help <command>` and `commandinfo <command>`) has a syntax help description with either no parameters, required parameters, optional parameters, or a combination of required and optional parameters.
 
 A command that is surrounded with carets (`<command>`) means the parameter is required.  
 A command that is surrounded with brackets (`[command]`) means the parameter is optional.  
