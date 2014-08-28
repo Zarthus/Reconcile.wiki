@@ -31,7 +31,7 @@ isOp(nick, channel), isVoice(nick, channel), isOn(nick, channel)
 
 To get a metadata entry from the config, use `getMetadata("metadata")`, and by default any configuration that matches your class name from the config is loaded in `self.module_data`.  
 
-If you want to log things within your module, there are six methods to do this, they all only require the parameter `message`, these should be used over `print()` at all times.
+If you want to log things within your module, there are six methods to do this, they all only require the parameter `message`, these should be used over `print()` at all times. These commands are
 ```
 self.log("This is a normal log message.")
 self.log_verbose("This will only show up if the metadata setting verbose is set to true.")
