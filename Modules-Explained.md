@@ -42,7 +42,7 @@ self.debug("Only use this if something *seriously* went wrong, this will both me
            "as well as be logged.")
 ```
 
-Last is the `requireApiKey("apiname")` to be placed in the on_module_load callback, for a proper example of this please see the class below.  
+Last is the `requireApiKey("apiname")` to be placed in the on_module_load callback, for a proper example of this please see [Example: Full Module](https://github.com/Zarthus/Reconcile/wiki/Example:Full-Module).  
 
 
 
