@@ -31,6 +31,17 @@ isOp(nick, channel), isVoice(nick, channel), isOn(nick, channel)
 
 To get a metadata entry from the config, use `getMetadata("metadata")`, and by default any configuration that matches your class name from the config is loaded in `self.module_data`.  
 
+If you want to log things within your module, there are six methods to do this, they all only require the parameter `message`, these should be used over `print()` at all times.
+```
+self.log("This is a normal log message.")
+self.log_verbose("This will only show up if the metadata setting verbose is set to true.")
+self.warning("This is a warning, put your hands in the air.")
+self.warning_verbose("This will only show up if the metadata setting verbose is set to true.")
+self.error("A severe error has occurred within the function throw_an_error()")
+self.debug("Only use this if something *seriously* went wrong, this will both message debug_chan if set, "
+           "as well as be logged.")
+```
+
 Last is the `requireApiKey("apiname")` to be placed in the on_module_load callback, for a proper example of this please see the class below.  
 
 
