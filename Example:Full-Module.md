@@ -30,7 +30,15 @@ class Example(moduletemplate.BotModule):
         You can handle things like regexes in here, but for general commands you should
         use on_command.
         """
-        pass
+        # Examples on how you can log in modules, do *not* use print()
+        self.log("A private message by {} has been received.".format(nick))
+        
+        if target.startswith("#"):
+            if "help me" in message: 
+                self.warning("{} is requesting assistance in {}!".format(nick, target))
+
+            if "log an error" in message:
+                self.error("{} said '{}' in {}".format(nick, message, target))
 
     def on_action(self, target, nick, action):
         """See on_privmsg"""
