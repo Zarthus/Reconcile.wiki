@@ -12,7 +12,7 @@ If you have an erroneous configuration, try putting your configuration file thro
       "server": "irc.esper.net", // server to connect to.
       "port": 6667, // port to connect to - do not use a plus sign.
       "ssl": false, // connecting with ssl or not 
-      "znc": "MyNick/MyNetwork:MyPassword", // If set to a string, we will watch for notices from ZNC asking us to authenticate, then send the string as PASS to the server. If you want to use ZNC, ensure server and port point to the right destinations.
+      "znc": "MyNick/MyNetwork:MyPassword", // (optional) If set to a string, we will watch for notices from ZNC asking us to authenticate, then send the string as PASS to the server. If you want to use ZNC, ensure server and port point to the right destinations.
 
       "nick": "Reconcile", // the primary nickname to try. 
       "altnick": "Reconcile_", // if the primary nickname is taken, we connect with this instead. Leave blank for nick_
