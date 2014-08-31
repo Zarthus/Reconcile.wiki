@@ -81,7 +81,7 @@ If you have an erroneous configuration, try putting your configuration file thro
       "rate_limit_delay": 10 // time in seconds on how often you can use a command from this module.
     },
 
-    "Factoids": {
+    "Factoid": {
       "global_factoids": true // Store factoids globally (the same for every channel) or per channel.
     },
 
