@@ -82,7 +82,7 @@ If you have an erroneous configuration, try putting your configuration file thro
     },
 
     "Factoids": {
-      "global_factoids": true
+      "global_factoids": true // Store factoids globally (the same for every channel) or per channel.
     },
 
     "Quote": {
