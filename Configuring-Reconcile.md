@@ -17,7 +17,7 @@ If you have an erroneous configuration, try putting your configuration file thro
       "nick": "Reconcile", // the primary nickname to try. 
       "altnick": "Reconcile_", // if the primary nickname is taken, we connect with this instead. Leave blank for nick_
 
-      "ident": "reconcile", // the ident (also known as username) of the bot 
+      "user": "reconcile", // the ident (also known as username) of the bot 
       "realname": "Zarthus his bot", // the real name of the bot, if left blank it will contain a link to the github repository
 
       "account": "zarthus-bots", // the account to identify to.
