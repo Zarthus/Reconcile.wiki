@@ -1,14 +1,18 @@
 Running Reconcile under supervisord is possible, here's how:
 
 You will need to create two files:
-<repository root>/supervisord.compat.sh
+
+````<repository root>/supervisord.compat.sh````
+
 ````
 #!/bin/bash
 cd $(dirname $0)
 rm ircbot.pid
 exec /usr/bin/python3 bot.py
 ````
-/etc/supervisor/conf.d/reconcile.conf
+
+```` /etc/supervisor/conf.d/reconcile.conf ````
+
 ````
 [program:reconcile]
 command=<absolute path to repository root>/supervisord.compat.sh
