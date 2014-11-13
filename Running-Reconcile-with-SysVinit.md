@@ -1,5 +1,5 @@
-You will need the script at the bottom of the page (change the indicated values at the top).
-You will then need to ````chmod +x```` it and run ````update-rc.d <script name> defaults````.
+You will need the script at the bottom of the page (change the indicated values at the top), put it in ```` /etc/init.d/reconcile ````.
+You will then need to ````chmod +x```` it and run ````update-rc.d reconcile defaults````.
 
 ````
 #! /bin/sh
