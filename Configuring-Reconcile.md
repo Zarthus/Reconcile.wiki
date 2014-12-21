@@ -23,6 +23,7 @@ If you have an erroneous configuration, try putting your configuration file thro
 
       "account": "zarthus-bots", // the account to identify to.
       "password": "irc-password", // the password the bot should use to identify to the account specified.
+      "auth_string": "PRIVMSG NickServ@services.your.net :IDENTIFY %account% %password%", // Advanced config option, see the own wiki page for this option.
 
       "command_prefix": "!", // The prefix all commands will have.
       "invite_join": true, // join channels when invited by anyone
