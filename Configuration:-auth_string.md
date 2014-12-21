@@ -1,7 +1,7 @@
 Authentication String
 =====================
 
-In Reconcile 1.2-dev a new configuration option was introduced to tackle the problem issue #46 introduced.
+In Reconcile 1.2-dev ([`c2072d0`](https://github.com/Zarthus/Reconcile/commit/c2072d085a5af5cae6ea20cc51424a09a678409d)) a new configuration option was introduced to tackle the problem issue #46 introduced.
 
 This configuration option is `auth_string`, it makes Reconcile compatible with all types of services.
 
