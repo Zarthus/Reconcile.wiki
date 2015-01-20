@@ -1,4 +1,4 @@
-### Detection of URLs using url.py
+### Detection of URLs using urlparse.py
 
 Reconcile tries to smartly determine how likely something is an URL with the aid of a complex regular expression and a series of tests being performed on the extractions of the regular expression.
 
@@ -7,12 +7,12 @@ Reconcile tries to smartly determine how likely something is an URL with the aid
 To check if something is an URL with Reconcile, you can do this using a very small snippet of code.
 
 ```python
-from tools import url
+from tools import urlparse
 
-urlclass = url.Url("https://google.com")
+url = urlparse.Url("https://google.com")
 
-if urlclass.isUrl():
-  print("Yes! {} is an url.".format(urlclass.getUrl())
+if url.isUrl():
+  print("Yes! {} is an url.".format(url.getUrl())
 ```
 
 #### The getters of the Url class.
@@ -65,4 +65,4 @@ Not all of them are required to get a high certainty rating, and urls having a f
 
 For your convenience, there is a `debug_url.py` module in the `disabled_modules` folder which you can use to get more information about your URLs.
 
-It helps if you call `urlclass.getAsDict()` as well to see where the gaps are, and how the certainty factors are rated. `urlclass.getFactors()` will also help finding out what is causing a high or low certainty rating.
+It helps if you call `url.getAsDict()` as well to see where the gaps are, and how the certainty factors are rated. `url.getFactors()` will also help finding out what is causing a high or low certainty rating.
