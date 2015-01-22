@@ -87,6 +87,16 @@ If you have an erroneous configuration, try putting your configuration file thro
       "global_factoids": true // Store factoids globally (the same for every channel) or per channel.
     },
 
+    "FloodDetect": { // See wiki page Module: FloodDetect for more information
+      "channels": "#zarthus", // Required, the module will not load without this.
+      "report_channel": "#zarthus", // optional (but recommended) logging channel.
+
+      "max_warnings": 3, // maximum amount of warnings to give before the final kickban.
+      "message_interval": 10, // how many seconds until the timer resets?
+      "message_max_per_interval": 8, // how many messages per interval
+      "expiry_seconds": 7200 // when do we purge all warnings and bans from our knowledgebase.
+    }
+
     "Quote": {
         "quote_ratelimit": 15, // how many seconds should (a channel | person) wait before being able to use `quote` again?
         "quote_ratelimit_individual": true // should we make the entire channel wait when a quote is used, or have the timeout be specific to one person.
