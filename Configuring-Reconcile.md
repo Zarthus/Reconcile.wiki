@@ -95,7 +95,7 @@ If you have an erroneous configuration, try putting your configuration file thro
       "message_interval": 10, // how many seconds until the timer resets?
       "message_max_per_interval": 8, // how many messages per interval
       "expiry_seconds": 7200 // when do we purge all warnings and bans from our knowledgebase.
-    }
+    },
 
     "Quote": {
         "quote_ratelimit": 15, // how many seconds should (a channel | person) wait before being able to use `quote` again?
