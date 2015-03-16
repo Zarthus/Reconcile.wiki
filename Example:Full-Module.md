@@ -1,4 +1,4 @@
-```
+```py
 """
 ExampleModule by Zarthus
 Does things that you expect an Example to do.
