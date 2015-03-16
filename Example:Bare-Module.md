@@ -1,6 +1,6 @@
 And here is a bare module containing only the bare essentials:
 
-```
+```py
 """
 MyModule by Zarthus
 Licensed under <license>
