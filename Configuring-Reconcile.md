@@ -5,7 +5,7 @@ Some configuration options are required where others are optional. `config.py` w
 
 If you have an erroneous configuration, try putting your configuration file through a JSON validator like http://jsonlint.com/.
 
-```
+```js
 {
   "irc": { // irc block
     "espernet": { // name of the block.
