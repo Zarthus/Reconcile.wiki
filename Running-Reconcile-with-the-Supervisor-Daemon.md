@@ -4,7 +4,7 @@ You will need to create two files:
 
 ````<repository root>/supervisord.compat.sh````
 
-````
+````bash
 #!/bin/bash
 cd $(dirname $0)
 rm ircbot.pid
