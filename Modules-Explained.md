@@ -9,7 +9,7 @@ on_privmsg(channel, nick, message), on_action(channel, nick, action),
 on_join(self, nick, channel), on_part(self, nick, channel, message),
 on_kick(self, nick, channel, knick, reason), on_quit(self, nick, message),
 on_command(channel, nick, command, commandtext, mod, admin),  
-on_numeric(numeric, data)`  
+on_numeric(numeric, data)  
 ```
 
 To respond to users, you can use the method `reply_target(target, nick, message)`, where nick may be None, and it will not preceed the message with the users nickname. 
