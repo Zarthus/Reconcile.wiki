@@ -62,6 +62,10 @@ If you have an erroneous configuration, try putting your configuration file thro
       // (optional) A list of channels the 'join' command is unable to join.
       "disallowed_channels": [
         "#channel1", "#fakereconcile"
+      ],
+
+      "ignorelist": [
+       "zarthus", "*@zarth.us"
       ]
     }
   },
